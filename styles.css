@@ -1,0 +1,60 @@
+body{
+    background-color: burlywood;
+}
+
+h1{
+    background-color: aqua;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: blanchedalmond;
+    font-size: 55px;
+    letter-spacing: 12px;
+    text-align: center;
+    font-variant: small-caps;
+    word-spacing: 2px;
+}
+
+p{
+    font-size: 12px;
+    text-align: center;
+    font-weight: 200;
+    word-spacing: 8px;
+    text-decoration: dotted;
+}
+
+h2{
+    border: 2px black dotted ;
+    border-top: 30px black solid;
+    border-bottom: 2px red ridge;
+    border-right: 2px blue dashed;
+    border-left: 2px burlywood groove;
+
+    padding-top: 50px;
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    /* margin */
+    /* margin 70px */
+
+    margin-top: 40px;
+    margin-bottom: 50px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+a{
+    text-decoration: none;
+    font-size: 20px;
+    background-color: blueviolet;
+    color: aqua;
+
+}
+
+a:hover{
+    background-color: black;
+    color: aquamarine;
+    text-decoration: underline;
+}
+
+h1:hover{
+    background-color: azure;
+}
