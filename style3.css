@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(189, 239, 200);
+
+}
+
+#par1{
+    color: burlywood;
+    background-color: rgb(169, 150, 123);
+    font-size: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+#par2{
+    color: antiquewhite;
+    font-size: 20px;
+    text-decoration: underline;
+    text-align: center;
+    text-shadow: 10px;
+    text-transform: uppercase;
+    padding: 10px;
+}
+#par3{
+    color: antiquewhite;
+    background-color: chocolate;
+    font-size: 20px;
+    text-transform: capitalize;
+    text-decoration: overline;
+    padding: 15px;
+}
+.myparagraph{
+    color: aqua;
+    font-size: x-small;
+    background-color: antiquewhite;
+    padding: 12px;
+}
